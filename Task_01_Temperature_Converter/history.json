@@ -1,1 +1,11 @@
-[]
+[
+    {
+        "input": 25.0,
+        "unit": "C",
+        "results": {
+            "Celsius": 25.0,
+            "Fahrenheit": 77.0,
+            "Kelvin": 298.15
+        }
+    }
+]
