@@ -1,69 +1,57 @@
-# Prodigy Infotech – Software Development Internship
+# Prodigy Infotech | Software Development Internship
 
-A collection of five Python projects completed as part of the Prodigy Infotech Software Development Internship.
+A collection of five Python projects developed as part of the **Prodigy Infotech Software Development Internship**. These projects demonstrate practical programming skills, problem-solving, data handling, automation, and software testing.
 
-## Projects
+## 📌 Project Portfolio
 
-### 1. Smart Temperature Converter
-- Converts temperatures between Celsius, Fahrenheit, and Kelvin.
-- Validates temperature inputs.
-- Maintains conversion history using JSON.
-- Includes automated tests.
+| No. | Project | Description |
+|---|---|---|
+| 01 | [Smart Temperature Converter](Task_01_Temperature_Converter/) | Temperature conversion between Celsius, Fahrenheit, and Kelvin with validation and history tracking. |
+| 02 | [Number Guessing Game](Task_02_Number_Guessing_Game/) | Interactive guessing game with difficulty levels, hints, scoring, and player statistics. |
+| 03 | [Contact Management System](Task_03_Contact_Management_System/) | Contact management with add, view, search, update, delete, and input validation features. |
+| 04 | [Sudoku Solver](Task_04_Sudoku_Solver/) | 9×9 Sudoku puzzle solver implemented using the backtracking algorithm. |
+| 05 | [E-commerce Web Scraper](Task_05_Web_Scraping/) | Extracts book names, prices, ratings, and product URLs and exports the data to CSV. |
 
-### 2. Number Guessing Game
-- Interactive number guessing game with three difficulty levels.
-- Provides hints and tracks attempts.
-- Stores scores and player statistics in JSON.
-- Includes automated tests.
+## 🛠️ Technologies & Tools
 
-### 3. Contact Management System
-- Add, view, search, update, and delete contacts.
-- Validates names, phone numbers, and email addresses.
-- Detects duplicate contact details.
-- Uses JSON for data storage.
+- **Programming Language:** Python
+- **Web Scraping:** Requests, BeautifulSoup
+- **Data Storage:** JSON, CSV
+- **Testing:** Pytest
+- **Version Control:** Git, GitHub
+- **Development Environment:** Visual Studio Code
 
-### 4. Sudoku Solver
-- Solves 9×9 Sudoku puzzles using the backtracking algorithm.
-- Validates rows, columns, and 3×3 boxes.
-- Detects invalid and unsolvable puzzles.
-- Includes automated tests.
+## 🚀 Getting Started
 
-### 5. E-commerce Web Scraper
-- Extracts book names, prices, ratings, and product URLs.
-- Uses Requests and BeautifulSoup.
-- Exports collected data into CSV format.
-- Includes error handling and automated tests.
+### Prerequisites
 
-## Technologies Used
+- Python 3.x
+- Git
+- Visual Studio Code or any Python-supported editor
 
-- Python
-- Requests
-- BeautifulSoup
-- CSV and JSON
-- Pytest
-- Git and GitHub
-
-## How to Run
-
-Clone this repository:
+### Clone the Repository
 
 ```bash
 git clone https://github.com/Subasri8122005/Prodigy_Infotech_Software_Development_Internship.git
 ```
 
-Open the required project folder:
+### Run a Project
+
+Navigate to the required project directory:
 
 ```bash
 cd Task_01_Temperature_Converter
 ```
 
-Run the Python application:
+Run the application:
 
 ```bash
 py main.py
 ```
 
-For Task 05, install dependencies first:
+Repeat with the corresponding folder name to run another project.
+
+### Install Dependencies – Web Scraper
 
 ```bash
 cd Task_05_Web_Scraping
@@ -71,14 +59,49 @@ py -m pip install -r requirements.txt
 py main.py
 ```
 
-## Running Tests
+## 🧪 Running Tests
 
-From the relevant task folder, run:
+Each project includes automated tests where applicable.
+
+Navigate to a project folder and execute:
 
 ```bash
 py -m pytest -v
 ```
 
-## Author
+## 📂 Repository Structure
 
-Subasri S
+```text
+Prodigy_Infotech_Projects/
+│
+├── Task_01_Temperature_Converter/
+├── Task_02_Number_Guessing_Game/
+├── Task_03_Contact_Management_System/
+├── Task_04_Sudoku_Solver/
+├── Task_05_Web_Scraping/
+│
+├── .gitignore
+└── README.md
+```
+
+## 🎯 Key Learning Outcomes
+
+- Python programming and modular code organization
+- Problem-solving and algorithm implementation
+- Input validation and exception handling
+- JSON and CSV data management
+- Web scraping and data extraction
+- Automated testing using Pytest
+- Git and GitHub version control
+
+## 👩‍💻 Author
+
+**Subasri S**
+
+B.Tech – Information Technology
+
+[GitHub Profile](https://github.com/Subasri8122005)
+
+---
+
+*Developed as part of the Prodigy Infotech Software Development Internship.*
